@@ -12,7 +12,7 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 * **[Asah](http://www.dicoding.com/asah)** Cohort as **AI Full-Stack Developer** - [2026]
 * **[Petrolida Website](http://petrolida.com)** as **Manager Front-end** - [2026]
-* **[SRE ITS Website](http://www.sre-its.com)** as **Manager Front-end** - [2026]
+* **[SRE ITS Website](http://sre-its.com)** as **Manager Front-end** - [2026]
 * **[Ini Lho ITS Website](http://inilho.its.ac.id)** as **Front-end Expert** - [2026]
 * **[180DC ITS Website](http://180dcits.com)** as **Brand Website Analyst** - [2026]
 
@@ -22,8 +22,8 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 ### What Have I Done
 
-* **[Schematics Website](http://www.schematics-its.com)** as **Deputy Head of Web Development** - [2026]
-* **[Gerigi x UKM Expo Website](http://www.gerigixukmexpoits.id)** as **Front-end Developer** - [2026]
+* **[Schematics Website](http://schematics-its.com)** as **Deputy Head of Web Development** - [2026]
+* **[Gerigi x UKM Expo Website](http://gerigixukmexpoits.id)** as **Front-end Developer** - [2026]
 * **[SPMB Jatim Website](http://spmbjatim.net)** as **Junior Front-end Developer** - [2026]
 * **[BEM-FTEIC Website](http://bem-fteic.com)** as **Front-end Developer** - [2026]
 * **ITTOKS Website** a paid project as **Fullstack Developer** - [2025]
