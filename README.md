@@ -10,7 +10,7 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 ### Currently Working On
 
-* **[Asah](http://www.dicoding.com/asah)** Cohort as **AI Full-Stack Developer** - [2026]
+* **[Asah](http://dicoding.com/asah)** Cohort as **AI Full-Stack Developer** - [2026]
 * **[Petrolida Website](http://petrolida.com)** as **Manager Front-end** - [2026]
 * **[SRE ITS Website](http://sre-its.com)** as **Manager Front-end** - [2026]
 * **[Ini Lho ITS Website](http://inilho.its.ac.id)** as **Front-end Expert** - [2026]
