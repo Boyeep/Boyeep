@@ -10,27 +10,27 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 ### Currently Working On
 
-* **[Asah](https://www.dicoding.com/asah)** Cohort as **AI Full-Stack Developer** - [2026]
+* **[Asah](http://www.dicoding.com/asah)** Cohort as **AI Full-Stack Developer** - [2026]
 * **[Petrolida Website](http://petrolida.com)** as **Manager Front-end** - [2026]
-* **[SRE ITS Website](https://www.sre-its.com)** as **Manager Front-end** - [2026]
-* **[Ini Lho ITS Website](https://inilho.its.ac.id)** as **Front-end Expert** - [2026]
-* **[180DC ITS Website](https://180dcits.com)** as **Brand Website Analyst** - [2026]
+* **[SRE ITS Website](http://www.sre-its.com)** as **Manager Front-end** - [2026]
+* **[Ini Lho ITS Website](http://inilho.its.ac.id)** as **Front-end Expert** - [2026]
+* **[180DC ITS Website](http://180dcits.com)** as **Brand Website Analyst** - [2026]
 
 ### Side Projects
 
-* Give it a try! -> **[Nextjs & Go Template](https://next-go.boysteven.com)** - **[Nextjs & CV Template](https://next-cv.boysteven.com)** - **[Nextjs-Bun Template](https://next-bun.boysteven.com)**
+* Give it a try! -> **[Nextjs & Go Template](http://next-go.boysteven.com)** - **[Nextjs & CV Template](http://next-cv.boysteven.com)** - **[Nextjs-Bun Template](http://next-bun.boysteven.com)**
 
 ### What Have I Done
 
-* **[Schematics Website](https://www.schematics-its.com)** as **Deputy Head of Web Development** - [2026]
-* **[Gerigi x UKM Expo Website](https://www.gerigixukmexpoits.id)** as **Front-end Developer** - [2026]
-* **[SPMB Jatim Website](https://spmbjatim.net)** as **Junior Front-end Developer** - [2026]
-* **[BEM-FTEIC Website](https://bem-fteic.com)** as **Front-end Developer** - [2026]
+* **[Schematics Website](http://www.schematics-its.com)** as **Deputy Head of Web Development** - [2026]
+* **[Gerigi x UKM Expo Website](http://www.gerigixukmexpoits.id)** as **Front-end Developer** - [2026]
+* **[SPMB Jatim Website](http://spmbjatim.net)** as **Junior Front-end Developer** - [2026]
+* **[BEM-FTEIC Website](http://bem-fteic.com)** as **Front-end Developer** - [2026]
 * **ITTOKS Website** a paid project as **Fullstack Developer** - [2025]
 * **Choice Studio Intern** as **Front-end Developer** - [2025]
 
 ### Extra
 
-* **[Open source contributions](https://github.com/Boyeep/Open-Source-Contributions)**
-* **[Certification](https://drive.google.com/drive/folders/1rvZxxQcv_mcUvirOtV1I_09cr4_k6H_C)**
-* **[CV](https://drive.google.com/file/d/1fWLioOsTaq5Nkik5OUlSsg8UJng35pAx/view)**
+* **[Open source contributions](http://github.com/Boyeep/Open-Source-Contributions)**
+* **[Certification](http://drive.google.com/drive/folders/1rvZxxQcv_mcUvirOtV1I_09cr4_k6H_C)**
+* **[CV](http://drive.google.com/file/d/1fWLioOsTaq5Nkik5OUlSsg8UJng35pAx/view)**
