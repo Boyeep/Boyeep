@@ -10,7 +10,6 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 ### Currently Working On
 
-* **[Ini Lho ITS Website](http://inilho.its.ac.id)** as **Front-end Expert** - [2027]
 * **[Futurest Website](http://futurest.id)** as **Manager Fullstack** - [2027]
 * **[TEDxITS Website](http://tedxits.com)** as **Manager Front-end** - [2027]
 * **[Petrolida Website](http://petrolida.com)** as **Manager Front-end** - [2027]
@@ -23,6 +22,7 @@ I'm lnterested on learning **Data Science**, **Quantitative Finance**, **Cyberse
 
 ### What Have I Done
 
+* **[Ini Lho ITS Website](http://inilho.its.ac.id)** as **Front-end Expert** - [2027]
 * **[180DC ITS Website](http://180dcits.com)** as **Brand Website Analyst** - [2026]
 * **[Schematics Website](http://schematics-its.com)** as **Deputy Head of Web Development** - [2026]
 * **[Gerigi x UKM Expo Website](http://gerigixukmexpoits.id)** as **Front-end Developer** - [2026]
